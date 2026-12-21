@@ -69,6 +69,8 @@ Copy one of these into your agent:
 
 Your agent tells you what something costs **before** it makes anything, and waits for your yes.
 
+> **Already plan reels with other skills?** Hand their beat table or teardown to `faceless-shorts`: the "visual" column becomes your clips, nothing to film.
+
 ## Skills
 
 | Skill | What you get |

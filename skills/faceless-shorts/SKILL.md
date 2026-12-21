@@ -17,6 +17,16 @@ People in these formats are always made up. No real people, brands or shows.
 
 Tools: `list_formats`, `create_story`, `render_story`, `get_story`.
 
+## Already have a script, beat table or teardown?
+
+Many people plan reels with other skills (a reel analyzer, a hook writer, a reel builder) that end in a table like `| # | spoken line | on-screen text | visual | secs |` and the words "film this". Nothing needs filming here:
+
+1. Take only the **visual** column. Write each row as one plain scene sentence: what is in frame, what moves, the light. Drop real people, brands and logos; say "unbranded".
+2. Call `create_story` with `script` set to those sentences, one paragraph per row (up to 12), and `title`. Say the price.
+3. After a yes, render as above. The spoken lines and on-screen text stay with the person: they go on top in their editor (Edits, CapCut), with captions and music.
+
+If they bring someone else's reel, copy its structure, never its words, people or footage.
+
 ## What makes people stop and share
 - **Open on the surprise.** The first frame is the most surprising moment, not the setup. Something changes in the first second.
 - **Three openers:** a first frame that works on mute, a first spoken line, and on-screen text that adds to it.
