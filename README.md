@@ -1,9 +1,10 @@
 <h1 align="center">OpenBroll skills</h1>
 
-<p align="center"><b>Say what your channel is about. Get a week of TikToks, Reels and Shorts.</b><br>
-Agent skills that plan, script and make short vertical videos, for Claude, Claude Code, ChatGPT, Codex and any agent that speaks MCP.</p>
+<p align="center"><b>A short-video workflow for your agent: find what works, write the hook, plan the beats, make the clips, post the week.</b><br>
+Skills for TikTok, Reels and Shorts, for Claude, Claude Code, ChatGPT, Codex and any agent that reads skills.</p>
 
 <p align="center">
+<a href="#the-workflow">The workflow</a> ·
 <a href="#quick-start">Quick start</a> ·
 <a href="#try-saying">Try saying</a> ·
 <a href="#skills">Skills</a> ·
@@ -24,6 +25,18 @@ Agent skills that plan, script and make short vertical videos, for Claude, Claud
 
 </details>
 
+## The workflow
+
+| Step | Skill | Needs |
+|---|---|---|
+| 1. Find what's really working in your niche, and why | [`study-a-reel`](skills/study-a-reel/SKILL.md) | Nothing. Free |
+| 2. Score your opening and get three stronger ones | [`hook-check`](skills/hook-check/SKILL.md) | Nothing. Free |
+| 3. Lay it out beat by beat: job, line, on-screen text, visual, seconds | [`beat-sheet`](skills/beat-sheet/SKILL.md) | Nothing. Free |
+| 4. Nothing to film? Make the visuals | [`faceless-shorts`](skills/faceless-shorts/SKILL.md), [`copy-a-post`](skills/copy-a-post/SKILL.md) | The OpenBroll connector |
+| 5. Plan and make a whole week, learning from last week's views | [`weekly-content`](skills/weekly-content/SKILL.md) | The OpenBroll connector |
+
+Steps 1-3 work on their own, with anything you film yourself. Step 4 onwards makes the clips for you.
+
 ## Quick start
 
 **Claude Code**
@@ -33,7 +46,7 @@ Agent skills that plan, script and make short vertical videos, for Claude, Claud
 /plugin install openbroll@openbroll
 ```
 
-Then run `/mcp` and sign in. No API key to copy.
+The planning skills work straight away. For the video-making ones, run `/mcp` and sign in: no API key to copy.
 
 **Any agent that reads skills (via [skills.sh](https://skills.sh))**
 
@@ -55,6 +68,10 @@ In the Claude app you can also upload any skill folder under Settings → Capabi
 
 Copy one of these into your agent:
 
+> Here are three Reels from my niche *(links or screenshots)*. Which one is really outperforming, and why?
+
+> Rate this hook: "I tried every sourdough starter so you don't have to."
+
 > Plan a week of TikToks for my corner bakery and make them.
 
 > Here's a Reel I love: *(paste the link or a screenshot)*. Make one like it about my dog-walking business.
@@ -75,6 +92,9 @@ Your agent tells you what something costs **before** it makes anything, and wait
 
 | Skill | What you get |
 |---|---|
+| [`study-a-reel`](skills/study-a-reel/SKILL.md) | Why a post works: the hook, beats, pacing and look, and whether it really beat that account's usual views. Free. |
+| [`hook-check`](skills/hook-check/SKILL.md) | Your first 3 seconds scored out of 100, what loses viewers, and three honest rewrites. Free. |
+| [`beat-sheet`](skills/beat-sheet/SKILL.md) | A timed plan for a 15, 30 or 60-second video: job, line, on-screen text, visual. Free. |
 | [`weekly-content`](skills/weekly-content/SKILL.md) | A week of posts planned around your niche: hooks, captions, hashtags and the videos themselves. Next week learns from your views. |
 | [`copy-a-post`](skills/copy-a-post/SKILL.md) | Your own version of a post you like: the same kind of shot, pace and style, about your subject. Never their footage, words or faces. |
 | [`faceless-shorts`](skills/faceless-shorts/SKILL.md) | Formats that work with nobody on camera: doorbell and CCTV clips, tiny stories, countdowns, explainers, quotes. |
@@ -97,17 +117,19 @@ Your agent tells you what something costs **before** it makes anything, and wait
 
 ```mermaid
 flowchart LR
+  S[Study, hook, beats: free] --> B
   A[You: one sentence] --> B[Your agent + these skills]
   B -->|hooks, scenes, captions| C[OpenBroll over MCP]
   C --> D[Video and picture models]
   D --> E[Vertical MP4s with sound, ready to post]
 ```
 
-The skills are plain Markdown. They teach your agent a good workflow: ask, plan, say the price, make, hand back. The rendering runs on [OpenBroll](https://openbroll.com), a hosted service with many video and picture models behind one balance, reached over MCP.
+The skills are plain Markdown. They teach your agent a good workflow: study, hook, plan, say the price, make, hand back. The first three steps run on your agent alone. The rendering runs on [OpenBroll](https://openbroll.com), a hosted service with many video and picture models behind one balance, reached over MCP.
 
 ## What it costs
 
-- **Free to start.** A new account gets free credits, enough for a first clip, and the first Kling Flash clip is free.
+- **Planning is free.** Studying reels, checking hooks and beat sheets cost nothing and need no account.
+- **Free to start making.** A new account gets free credits, enough for a first clip, and the first Kling Flash clip is free.
 - **Priced first.** Your agent says the price of every clip, picture or week before it starts, and waits for you.
 - **Capped.** When you connect, you choose a monthly limit for that agent. Anything above a per-call limit needs your confirmation.
 

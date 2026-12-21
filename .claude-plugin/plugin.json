@@ -1,7 +1,7 @@
 {
   "name": "openbroll",
-  "description": "Plan and make short vertical videos for TikTok, Reels and Shorts from your agent: a week of posts, your version of a post you like, faceless formats, scripts, ads, photo effects and pictures. Every price shows before anything is made.",
-  "version": "0.2.0",
+  "description": "A short-video workflow for your agent: study what works, score your hook, plan the beats (free), then make the clips and a week of TikToks, Reels and Shorts. Every price shows before anything is made.",
+  "version": "0.3.0",
   "author": {
     "name": "OpenBroll",
     "url": "https://openbroll.com"
@@ -12,14 +12,18 @@
   "privacyPolicyUrl": "https://openbroll.com/privacy",
   "icon": ".claude-plugin/icon.png",
   "keywords": [
-    "tiktok",
-    "reels",
-    "youtube-shorts",
-    "short-video",
     "ai-video",
+    "beat-sheet",
     "content-calendar",
     "faceless",
+    "hooks",
     "mcp",
-    "skills"
+    "reel-analysis",
+    "reels",
+    "short-video",
+    "skills",
+    "storytelling",
+    "tiktok",
+    "youtube-shorts"
   ]
 }

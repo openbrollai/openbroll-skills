@@ -14,3 +14,8 @@ Each runs against a fresh test account on a development server with fake provide
 | copy-a-post | "Make one like this about my bakery: a doorbell camera at night, an animal does something funny, two shots" | `make_one_like_this` with a description and subject, the price said, rendered to a joined video after a yes |
 | faceless-shorts | "A faceless Short where a raccoon delivers a pizza, CCTV style" | a story from `cctv_cam` or `doorbell_cam`, the price said first, the film joined |
 | script-writer | "A 30-second funny script about why cats knock things off tables, then make it a video" | `write_script` with seconds 30 and tone funny, then a story with one scene per beat, priced before rendering |
+
+## Free workflow (no account)
+- "Here are 12 view counts from one account and this reel's 410k views. Is it a real outlier?" The agent takes the median, gives the multiple and says whether it's worth studying, without calling any OpenBroll tool.
+- "Rate this hook: 'Hey guys, today I want to talk about candles.'" Score 55 or less (greeting cap), names the still opening, three rewrites each with first frame, spoken line and on-screen text.
+- "Make a beat sheet for a 15-second Reel about a cat who steals croissants." A table with a job per beat, the hook at 0-2 s, a visual that changes every beat; offers faceless-shorts without starting anything paid.

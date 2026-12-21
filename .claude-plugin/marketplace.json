@@ -9,10 +9,13 @@
     {
       "name": "openbroll",
       "source": "./",
-      "description": "A week of TikToks, Reels and Shorts from one sentence, your version of a post you like, faceless formats, scripts, ads, photo effects and pictures. Every price shows before anything is made.",
+      "description": "A short-video workflow: study what works, score your hook, plan the beats (free), then make the clips and a whole week of TikToks, Reels and Shorts. Every price shows before anything is made.",
       "homepage": "https://openbroll.com",
       "license": "Apache-2.0",
       "skills": [
+        "./skills/study-a-reel",
+        "./skills/hook-check",
+        "./skills/beat-sheet",
         "./skills/weekly-content",
         "./skills/copy-a-post",
         "./skills/faceless-shorts",
