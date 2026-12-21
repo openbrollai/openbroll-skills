@@ -24,6 +24,7 @@ Tools: `get_format_stats`, `list_formats`, `create_content_plan`, `get_content_p
 - **Every beat has a job:** hook, setup, turn, payoff. Cut any beat without one.
 - **Worth sending:** ask who someone would send this to, and why. Make that obvious.
 - **Series beat one-offs:** a recurring character or format with a numbered title gives people a reason to follow.
+- **Show the work, earn the trust:** for each post, give the caption a line with the sentence that made it and its real price, and offer the full prompt for a pinned comment. People trust what they can remake.
 - **Honest:** say it is made with AI in one line, tick the network's AI label, never fake reviews, results or "real footage".
 
 ## Rules for every render
