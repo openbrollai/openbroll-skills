@@ -17,6 +17,14 @@ Never ask for or recreate the original's footage, voice, words, faces, logos or 
 
 Tools: `make_one_like_this`, `create_upload_link`, `render_story`, `get_story`, `render_content_plan`, `get_content_plan`.
 
+## What makes people stop and share
+- **Open on the surprise.** The first frame is the most surprising moment, not the setup. Something changes in the first second.
+- **Three openers:** a first frame that works on mute, a first spoken line, and on-screen text that adds to it.
+- **Every beat has a job:** hook, setup, turn, payoff. Cut any beat without one.
+- **Worth sending:** ask who someone would send this to, and why. Make that obvious.
+- **Series beat one-offs:** a recurring character or format with a numbered title gives people a reason to follow.
+- **Honest:** say it is made with AI in one line, tick the network's AI label, never fake reviews, results or "real footage".
+
 ## Rules for every render
 - **Connect first.** These skills use the OpenBroll MCP server at `https://openbroll.com/mcp/skills`. In Claude Code the plugin adds it: run `/mcp` and sign in. In other clients, add a connector with that URL. A new account starts with free credits; no API key is needed.
 - **Price before spending.** Before anything renders, say what it costs in dollars (the tool's own quote, `estimate_cost` or `list_models`) and what the balance covers (`get_balance`). Start only after a yes, and pass the quoted credits as `confirm_credits` when a tool asks for it.
