@@ -1,0 +1,26 @@
+---
+name: faceless-shorts
+description: Make faceless YouTube Shorts, TikToks and Reels with OpenBroll from ready formats that need nobody on camera: doorbell and CCTV clips, dashcam and trail-cam moments, tiny five-scene stories, countdowns, myth vs fact, explainers, quotes and satisfying loops. Use when someone wants a faceless channel, viral-style clips without showing their face, or a quick format to fill a posting schedule.
+---
+# Faceless Shorts
+
+1. Ask what the channel is about and pick a format with them. Call `list_formats` (family `viral`) and offer three that fit, for example:
+   - **Found footage:** `doorbell_cam`, `cctv_cam`, `dashcam`, `trail_cam`, `bodycam`. Funny or sweet moments with animals or made-up people.
+   - **Tiny stories:** `story_5`, `mini_trailer`, `nursery_rhyme`.
+   - **Lists and facts:** `countdown`, `three_things`, `myth_fact`, `explainer_3d`, `quote_video`.
+   - **Calm loops:** `satisfying_loop`, `asmr_macro`, `time_lapse`, `nature_clip`.
+2. Call `create_story` with `format_id` and a one-line `subject` ("a raccoon delivers a pizza"). Add a `look` from `list_formats` if they want a style. It is free and returns the scenes and the price.
+3. Say the price. After a yes, `render_story` step `pictures`, then `clips`, then `film` (free). Check `get_story` between steps.
+4. Hand back the video link with a hook and caption. Offer to turn it into a week with the `weekly-content` skill.
+
+People in these formats are always made up. No real people, brands or shows.
+
+Tools: `list_formats`, `create_story`, `render_story`, `get_story`.
+
+## Rules for every render
+- **Connect first.** These skills use the OpenBroll MCP server at `https://openbroll.com/mcp/skills`. In Claude Code the plugin adds it: run `/mcp` and sign in. In other clients, add a connector with that URL. A new account starts with free credits; no API key is needed.
+- **Price before spending.** Before anything renders, say what it costs in dollars (the tool's own quote, `estimate_cost` or `list_models`) and what the balance covers (`get_balance`). Start only after a yes, and pass the quoted credits as `confirm_credits` when a tool asks for it.
+- **Stay inside the budget** the person gave you. If the plan costs more, say so and offer a smaller version (fewer posts, fewer scenes, or pictures only).
+- **Running short?** If a tool says there are not enough credits, tell the person the balance, the shortfall and the link it gives to add credits. Nothing was spent.
+- **People in photos:** use a photo of a person only after they confirm it is of them or of people who agreed (`consent: true`). Never a celebrity, a real creator or anyone who has not agreed. Made-up people are fine.
+- **Results:** follow progress with `get_generation` (or `get_story`, `get_content_plan`); it says how long the model usually takes, so tell the person instead of guessing. Output links last 7 days: remind them to download what they keep. If a render fails, it costs nothing; say why in plain words and offer to try again.

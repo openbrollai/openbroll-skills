@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openbroll": {
+      "type": "http",
+      "url": "https://openbroll.com/mcp/skills"
+    }
+  }
+}
