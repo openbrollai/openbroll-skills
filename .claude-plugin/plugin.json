@@ -7,7 +7,7 @@
     "url": "https://openbroll.com"
   },
   "homepage": "https://openbroll.com",
-  "repository": "https://github.com/openbroll/openbroll-skills",
+  "repository": "https://github.com/openbrollai/openbroll-skills",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://openbroll.com/privacy",
   "icon": ".claude-plugin/icon.png",

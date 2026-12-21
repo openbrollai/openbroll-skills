@@ -29,7 +29,7 @@ Agent skills that plan, script and make short vertical videos, for Claude, Claud
 **Claude Code**
 
 ```bash
-/plugin marketplace add openbroll/openbroll-skills
+/plugin marketplace add openbrollai/openbroll-skills
 /plugin install openbroll@openbroll
 ```
 
@@ -38,7 +38,7 @@ Then run `/mcp` and sign in. No API key to copy.
 **Any agent that reads skills (via [skills.sh](https://skills.sh))**
 
 ```bash
-npx skills add openbroll/openbroll-skills
+npx skills add openbrollai/openbroll-skills
 ```
 
 **Claude app, ChatGPT or another MCP client**
