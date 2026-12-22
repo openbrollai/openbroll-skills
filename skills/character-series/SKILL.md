@@ -33,6 +33,7 @@ Check every episode before it goes out: same mark, same colours, same size again
 4. **The first episode you post fixes the look.** Compare its frames with the reference pictures. If they differ, viewers have seen the episode, not the plan: save a new character from its clearest frame, with the marks in the description ("both ears whole, dark tail tip, never white"), and use that one from then on.
 
 ## 4. Make each episode
+- **Before the next one, read the last one.** After a day, write down its views, comments, sends and who left early, then one thing to keep and one to change, and change the shots to match. No reaction from anyone new: show the person the numbers and ask before spending on another.
 - 3-5 shots joined into one video (`create_story` with `character_id` and one paragraph per shot, then `render_story`): pictures, clips, film. Say the whole episode's price first and stay inside the person's budget.
 - Use a clip model with sound and describe the sounds (footsteps on wet steps, a door creak). Silence where sound is expected loses people.
 - Describe how the character touches the world (paws on the step, a shadow under the porch light) so they don't look pasted in.
