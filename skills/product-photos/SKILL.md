@@ -6,7 +6,7 @@ description: Make e-commerce product photos from one product photo with OpenBrol
 
 Turns one photo of a product into the shots a store or ad needs.
 
-1. Ask for the product photo as a **public https link** (`image_url`), or use a finished picture from their OpenBroll library (`generation_id`, see `list_library`). If the photo is a file on their computer, call `create_upload_link`, send the file with an HTTP PUT (for example `curl -T photo.jpg "<link>"`, if you can run commands; otherwise ask them to run it), and use the returned `upload_id`.
+1. Ask for the product photo as a **public https link** (`image_url`), or use a finished picture from their OpenBroll library (`generation_id`, see `list_saved`, kind `renders`). If the photo is a file on their computer, call `create_upload_link`, send the file with an HTTP PUT (for example `curl -T photo.jpg "<link>"`, if you can run commands; otherwise ask them to run it), and use the returned `upload_id`.
 2. Call `list_templates` and pick the product family: `product-packshot` (white background), `product-lifestyle` (in use, in a real setting), `product-angles` (nine angles in one grid), `product-golden-hour` (warm relight), and `product-reveal` (a short clip).
 3. Show the person the shots you suggest with each one's price and the total. A typical set is packshot + lifestyle + angles.
 4. After a yes, call `use_template` for each one with the same image. A product photo needs no consent unless a person is in it.

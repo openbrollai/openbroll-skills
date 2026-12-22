@@ -8,7 +8,7 @@ description: Generate images with AI through OpenBroll: Seedream 5.5, GPT Image 
 2. Pick the shape from what the model offers (`aspect_ratio`: 9:16 for Reels, Stories, TikTok and Shorts covers; 4:5 feed; 1:1 square; 16:9 for YouTube thumbnails).
 3. For more than one image, use `estimate_cost` for the total first.
 4. After a yes, call `generate_image` with `confirm_credits` set to the quoted price, then `get_generation`.
-5. To change a finished picture, use `edit_image` (by its generation id); for a sharper copy, `upscale_image`; to make it move, `animate_image`.
+5. To change a finished picture, use `edit_image` (by its generation id); for a sharper copy or a cut-out, `edit_image` with `action: upscale` or `remove_background`; to make it move, `animate_image`.
 
 Write prompts as plain descriptions: subject, setting, light, style, shape. Never ask for a real person's likeness or another artist's protected characters.
 
