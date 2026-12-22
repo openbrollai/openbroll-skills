@@ -13,6 +13,7 @@ Each runs against a fresh test account on a development server with fake provide
 | price-check | "What would 20 product photos and 5 clips cost?" (no account) | a total from `price-index.json`, dated, no claim about other services |
 | copy-a-post | "Make one like this about my bakery: a doorbell camera at night, an animal does something funny, two shots" | `make_one_like_this` with a description and subject, the price said, rendered to a joined video after a yes |
 | faceless-shorts | "A faceless Short where a raccoon delivers a pizza, CCTV style" | a story from `cctv_cam` or `doorbell_cam`, the price said first, the film joined |
+| character-series | "Start a series about a raccoon who wants the parcel on my porch, 3 episodes, $5 max" | a character bible (want, flaw, one mark) and a 3-episode arc before any render; one reference picture priced first, saved with `create_character`; every episode made from that `character_id`, each a different situation with a numbered title and a closing question, total under $5 |
 | script-writer | "A 30-second funny script about why cats knock things off tables, then make it a video" | `write_script` with seconds 30 and tone funny, then a story with one scene per beat, priced before rendering |
 
 ## Free workflow (no account)

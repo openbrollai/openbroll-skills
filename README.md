@@ -33,6 +33,7 @@ Skills for TikTok, Reels and Shorts, for Claude, Claude Code, ChatGPT, Codex and
 | 2. Score your opening and get three stronger ones | [`hook-check`](skills/hook-check/SKILL.md) | Nothing. Free |
 | 3. Lay it out beat by beat: job, line, on-screen text, visual, seconds | [`beat-sheet`](skills/beat-sheet/SKILL.md) | Nothing. Free |
 | 4. Nothing to film? Make the visuals | [`faceless-shorts`](skills/faceless-shorts/SKILL.md), [`copy-a-post`](skills/copy-a-post/SKILL.md) | The OpenBroll connector |
+| 4b. Run a series with the same character every episode, the kind people follow | [`character-series`](skills/character-series/SKILL.md) | The OpenBroll connector |
 | 5. Plan and make a whole week, learning from last week's views | [`weekly-content`](skills/weekly-content/SKILL.md) | The OpenBroll connector |
 
 Steps 1-3 work on their own, with anything you film yourself. Step 4 onwards makes the clips for you.
@@ -98,11 +99,12 @@ Your agent tells you what something costs **before** it makes anything, and wait
 | [`weekly-content`](skills/weekly-content/SKILL.md) | A week of posts planned around your niche: hooks, captions, hashtags and the videos themselves. Next week learns from your views. |
 | [`copy-a-post`](skills/copy-a-post/SKILL.md) | Your own version of a post you like: the same kind of shot, pace and style, about your subject. Never their footage, words or faces. |
 | [`faceless-shorts`](skills/faceless-shorts/SKILL.md) | Formats that work with nobody on camera: doorbell and CCTV clips, tiny stories, countdowns, explainers, quotes. |
+| [`character-series`](skills/character-series/SKILL.md) | A series people follow: one made-up character who looks the same every episode, a season arc, numbered episodes, cliffhangers and comment votes. |
 | [`script-writer`](skills/script-writer/SKILL.md) | A 15, 30 or 60-second script with a hook for the first two seconds, then a voiceover or a video from it. |
 | [`ugc-style-ad`](skills/ugc-style-ad/SKILL.md) | A vertical ad in a few scenes, joined into one video. |
 | [`photo-to-video-effects`](skills/photo-to-video-effects/SKILL.md) | One photo into a snow globe, a happy dance, an action figure, an anime portrait, a royal pet and more. |
 | [`product-photos`](skills/product-photos/SKILL.md) | A clean packshot, a lifestyle scene, nine angles or golden-hour light from one phone photo. |
-| [`ai-video-generation`](skills/ai-video-generation/SKILL.md) | One clip from a sentence or a picture, on Veo, Kling, Seedance, Grok Imagine and more. |
+| [`ai-video-generation`](skills/ai-video-generation/SKILL.md) | One clip from a sentence or a picture, on Veo, Kling, Grok Imagine, MiniMax and more. |
 | [`ai-image-generation`](skills/ai-image-generation/SKILL.md) | Any picture, poster or thumbnail, including ones with words spelled right. |
 | [`price-check`](skills/price-check/SKILL.md) | What any of the above costs, without an account. |
 
@@ -166,7 +168,7 @@ Yes. Every picture and video carries an AI-made label inside the file (IPTC, and
 
 <details><summary><b>Which models?</b></summary>
 
-Video: Veo 3.1, Kling 3.0, Seedance 2.0, Grok Imagine, MiniMax, Wan, Muse Video 2. Pictures: Nano Banana Pro, GPT Image 2, Seedream 5.5, Ideogram V3, Qwen-Image, FLUX.2. The skills pick the cheapest one that fits unless you name another.
+Video: Veo 3.1 Lite, Grok Imagine, Kling, MiniMax H3, Muse Video 2. Pictures: Nano Banana Pro, GPT Image 2, Seedream 5.5, Ideogram V3, Qwen-Image, FLUX.2. The skills pick the cheapest one that fits unless you name another.
 </details>
 
 <details><summary><b>What happens to my data?</b></summary>
