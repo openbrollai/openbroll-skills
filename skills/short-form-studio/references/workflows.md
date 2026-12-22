@@ -7,7 +7,7 @@ Free steps are marked (free). Every paid step comes after the one yes in step 2 
 A clip made from a picture keeps that picture's shape, so make the picture 9:16.
 
 ## A. Product ad: buyers
-1. The product photo: `list_library`, or `create_upload_link` for a photo on their computer. Is it the real product, label included? If it is an AI picture, ask before selling with it.
+1. The product photo: `list_saved` (kind `renders`), or `create_upload_link` for a photo on their computer. Is it the real product, label included? If it is an AI picture, ask before selling with it.
 2. Agree up to 3 hooks that each say something different and true: the problem, the detail, the occasion. Three wordings of one idea is one test, not three.
 3. `make_ad_scene` with a format and place. Look at it: label word by word, size, shadow where it stands. Redo now if wrong, because every clip copies it.
 4. `make_ad_clips` with the hooks. Same scene, different first line, so the numbers show which line works.
@@ -46,18 +46,18 @@ A clip made from a picture keeps that picture's shape, so make the picture 9:16.
 3. Watch each: does it make sense to someone who never saw the rest? Drop the ones that don't, even if paid for.
 
 ## G. A week
-`get_post_stats`, `get_format_stats`, `list_formats`, `create_content_plan` (all free); one yes for the week; `render_content_plan` `pictures`, look at all of them, `clips`, `video`. Keep about one post in four for something new. Every post is a different situation, never one template with a word changed.
+`get_post_stats`, `list_formats` (and again with `results: true`), `create_content_plan` (all free); one yes for the week; `render_content_plan` `pictures`, look at all of them, `clips`, `video`. Keep about one post in four for something new. Every post is a different situation, never one template with a word changed.
 
 ## H. Talking and dubbing
 - **Presenter:** `generate_image` of a made-up person from text (face to camera, head and shoulders, plain light), `make_voiceover`, then `make_talking_video`. Priced per second of voice, so cut words first.
-- **Another language:** translate the script to about the same length, `make_voiceover`, then `dub_clip`.
+- **Another language:** translate the script to about the same length, `make_voiceover`, then `edit_clip` with `action: dub`.
 
 ## Small fixes
 | Problem | Tool |
 |---|---|
-| Silent clip of things (rain, traffic, a door) | `add_sound`. Not when a mouth is visible: it guesses a voice |
-| Clip ends too soon | `extend_clip` (clips made on Grok Imagine or Veo 3.1 Lite) |
-| Right motion, wrong look | `restyle_clip` (the result has no sound) |
-| Soft picture on a big screen | `sharpen_clip`, last, on the keeper only |
+| Silent clip of things (rain, traffic, a door) | `edit_clip` `add_sound`. Not when a mouth is visible: it guesses a voice |
+| Clip ends too soon | `edit_clip` `extend` (clips made on Grok Imagine or Veo 3.1 Lite) |
+| Right motion, wrong look | `edit_clip` `restyle` (the result has no sound) |
+| Soft picture on a big screen | `edit_clip` `sharpen`, last, on the keeper only |
 | Wrong shape | `edit_image` with an expand preset, before animating |
 | Template result not right | `redo_template` (once, free) |
