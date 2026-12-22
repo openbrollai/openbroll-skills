@@ -26,6 +26,7 @@ Example:
 | Two animals become four | A group, partly hidden | Two at most, never behind each other |
 | Face melts | Face fills the frame and moves | Face at half the frame or less |
 | Character grows, then shrinks | Moves towards a wide lens | Still or sideways; "its size stays the same" |
+| A prop changes size between shots | Each picture is made alone; "the same box as before" means nothing to it | Compare the pictures side by side; make later shots from a picture that holds the prop (`edit_image`), or cut the shot |
 | Orange halo round hair | "Golden hour" on people | Soft daylight from one window, no backlight |
 | Looks pasted in | No contact | Say contact, shadow, reflection |
 | Burst of tiny white text | Asked for a camera, got its display | "No on-screen display or timestamp" |
@@ -38,6 +39,7 @@ Example:
 - Does it match the script: size, place, time of day, starting state?
 - Every word readable and right, or no words at all?
 - Same character as the chosen picture: mark, colours, proportions?
+- All shots side by side: is every prop the same size against the character?
 - Light from one side on face, hair and background alike?
 - Room for words: top 11%, bottom 25% and the right 15% are covered by the app's buttons.
 

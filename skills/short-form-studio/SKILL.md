@@ -43,12 +43,12 @@ Each step is cheaper than the next, so faults are caught where they cost least.
 
 1. **Words.** Script, hook, on-screen lines. Check facts someone could look up. Free.
 2. **Voice**, if there is one. Its real length and its caption file set the length of every shot. Never render clips first and squeeze a voice in after.
-3. **Pictures**, one per shot, written by the shot recipe in [references/shots.md](references/shots.md).
-4. **Look at every picture** at full size, against the list in shots.md. Redo a picture here, not the clip.
-5. **Clips** from the pictures that passed. Use a model with sound unless a voice covers it all.
+3. **Pictures**, one per shot, written by the shot recipe in [references/shots.md](references/shots.md). For a full run with its real prompts, faults and cost, read [references/worked-example.md](references/worked-example.md).
+4. **Look at every picture** at full size, against the list in shots.md, then all of them side by side. Redo a picture here, not the clip.
+5. **Clips** from the pictures that passed. Use a model with sound unless a voice covers it all. Give each clip an effort and a turn, not a pose.
 6. **Check every clip**: `uv run scripts/short.py check clip1.mp4 clip2.mp4`, then open the frame sheets it draws and look. It samples 8 frames a second because most faults last under half a second.
 7. **Finish.** `render_story` step `film` joins clips for free and keeps the AI label inside the file: use it when nothing goes on top. For a voice, captions or a hook on screen, use `uv run scripts/short.py finish plan.json out.mp4`. The plan format is at the top of the script.
-8. **Check the finished file** the same way, once as a stranger with the sound off.
+8. **Check the finished file** the same way, once as a stranger with the sound off. Words or a surprise in the first frame; every shot gone once its action lands. Cutting is free, so cut before paying for a redo.
 
 `scripts/` is inside this skill's own folder; run it by its full path. It needs ffmpeg and runs only on this computer. Without a shell (Claude app, ChatGPT), hand over the joined film, the voice file, its .vtt captions and the on-screen lines with times, for an editor such as Edits or CapCut.
 

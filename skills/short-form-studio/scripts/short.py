@@ -92,6 +92,8 @@ def check(path, out):
             problems.append(f"silent from {max(a, 0):.1f}s to {b:.1f}s")
         m = re.search(r'"input_i" : "(-?[\d.]+|-inf)"', log)
         loud = m.group(1) if m else None
+        if loud and loud != "-inf" and float(loud) < -20:
+            problems.append(f"quiet ({loud} LUFS; phones expect about -14): `finish` evens it out")
     else:
         problems.append("no sound at all")
 
@@ -256,7 +258,7 @@ def finish(plan_path, out):
         for i, (_, a, b, sound) in enumerate(parts):
             graph.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p[v{i}]")
             src = f"[{i}:a]" if sound else f"anullsrc=r=48000:cl=stereo,atrim=0:{b - a:.3f},"
-            graph.append(f"{src}aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{b - a:.3f},asetpts=PTS-STARTPTS[a{i}]")
+            graph.append(f"{src}aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{b - a:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.1,afade=t=out:st={max(0, b - a - 0.1):.3f}:d=0.1[a{i}]")
         graph.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][bed]")
 
         # Words are drawn as pictures: many ffmpeg builds come without the caption filters.
