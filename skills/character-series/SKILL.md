@@ -10,8 +10,8 @@ One-off clips get views; a character people care about gets followers. Treat thi
 Ask what the channel is about and who it's for, then write the bible with them:
 - **Name and one-line want.** Something they chase every episode ("Biscuit the raccoon wants the parcel on the porch").
 - **One flaw** that makes them fail in a funny or touching way, and one thing they'd never do.
-- **A look you'd know in one frame:** one unmistakable mark (a torn ear, a red scarf, one blue paw), a fixed palette, and a silhouette that reads at phone size.
-- **A face people want to see again.** For animals and mascots: a soft, round face, big shiny eyes, a small nose, a hopeful head tilt, young and a little chubby. A plain "realistic raccoon" looks like wildlife footage; nobody follows wildlife footage. Keep the mark small on a cute face (a little notch, not a torn ear).
+- **A look you'd know in one frame:** one unmistakable mark (a red scarf, one blue paw), a fixed palette, and a silhouette that reads at phone size.
+- **A face people want to see again.** For animals and mascots: a soft, round face, big shiny eyes, a small nose, a hopeful head tilt, young and a little chubby. A plain "realistic raccoon" looks like wildlife footage; nobody follows wildlife footage. Pick a mark that survives a small, dark, moving shot: a colour or something worn (a red scarf, one white paw). A little notch in an ear vanished from every clip we made with it.
 - **The world and its cast:** one setting that returns (a porch, a corner shop), and one or two side characters - a rival, a friend.
 - **The frame:** a format people already know, with a twist (doorbell camera, nature documentary, cooking show, dating show, workplace drama). Borrowed formats are understood in a second.
 Made-up characters only: no real people, celebrities, other creators' characters, brands or shows.
@@ -30,6 +30,7 @@ Write each episode with the `beat-sheet` skill and score its opening with `hook-
 2. Save it with `create_character` (name, a one-line description with the mark and palette, the picked picture). Free.
 3. Every scene starts from that character: `render_scene` with `character_id` for each shot's picture, then `animate_image` (or `create_story` with `character_id`) for the clip. Never re-describe the character from scratch in a new prompt; that is how looks drift.
 Check every episode before it goes out: same mark, same colours, same size against the world. If it drifted, redo that shot, don't post it.
+4. **The first episode you post fixes the look.** Compare its frames with the reference pictures. If they differ, viewers have seen the episode, not the plan: save a new character from its clearest frame, with the marks in the description ("both ears whole, dark tail tip, never white"), and use that one from then on.
 
 ## 4. Make each episode
 - 3-5 shots joined into one video (`create_story` with `character_id` and one paragraph per shot, then `render_story`): pictures, clips, film. Say the whole episode's price first and stay inside the person's budget.

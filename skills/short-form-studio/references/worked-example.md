@@ -19,6 +19,8 @@ First prompt, which gave a wildlife photo nobody would follow:
 Second prompt, which gave a character:
 > ...an **adorable** small, **chubby** young raccoon with a **soft fluffy round face, big round shiny dark eyes, a tiny pink-tipped nose**, small rounded ears with a little notch in his left ear, a fluffy ringed tail with a pale tip, and a **gentle, hopeful, curious expression, head slightly tilted**. Full body, sitting on a weathered wooden porch step at night, warm porch light from above, softly lit face, three-quarter view, photoreal with warm, endearing charm, no text.
 
+**The mark did not survive.** Both reference pictures had the notch and a pale tail tip. In the finished clips the notch was gone and the tail tip was dark in all but the first shot, and nobody compared them before posting. The fix: the look people saw became the official one, saved as a new character from a clean frame. Compare each shot picture with the reference before animating it.
+
 Describe the face and the feeling, not only the species. Make 2-3, and change the wording if none appeals; more takes of the same prompt give more of the same.
 
 ## 2. The shot pictures
