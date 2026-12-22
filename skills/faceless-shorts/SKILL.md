@@ -11,6 +11,8 @@ description: Make faceless YouTube Shorts, TikToks and Reels with OpenBroll from
    - **Calm loops:** `satisfying_loop`, `asmr_macro`, `time_lapse`, `nature_clip`.
 2. Call `create_story` with `format_id` and a one-line `subject` ("a raccoon delivers a pizza"). Add a `look` from `list_formats` if they want a style. It is free and returns the scenes and the price.
 3. Say the price. After a yes, `render_story` step `pictures`, then `clips`, then `film` (free). Check `get_story` between steps.
+   - After `pictures`, look at every picture before paying for clips: sizes that match the story, no writing or logos that crept in. Redo a picture rather than a clip.
+   - After `clips`, step through each clip at 8 frames a second or more before `film`. Found-footage formats sometimes get a burst of noise or text over the picture, and characters can grow or shrink for a second. Redo that clip (price first) or trim the broken seconds in an editor; a trimmed file needs the network's own AI label ticked when posting.
 4. Hand back the video link with a hook and caption. Offer to turn it into a week with the `weekly-content` skill.
 
 People in these formats are always made up. No real people, brands or shows.
