@@ -13,6 +13,7 @@
       "homepage": "https://openbroll.com",
       "license": "Apache-2.0",
       "skills": [
+        "./skills/short-form-studio",
         "./skills/study-a-reel",
         "./skills/hook-check",
         "./skills/beat-sheet",

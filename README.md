@@ -36,6 +36,8 @@ Skills for TikTok, Reels and Shorts, for Claude, Claude Code, ChatGPT, Codex and
 | 4b. Run a series with the same character every episode, the kind people follow | [`character-series`](skills/character-series/SKILL.md) | The OpenBroll connector |
 | 5. Plan and make a whole week, learning from last week's views | [`weekly-content`](skills/weekly-content/SKILL.md) | The OpenBroll connector |
 
+**Not sure which one?** Say what you want the video to do. [`short-form-studio`](skills/short-form-studio/SKILL.md) picks the workflow, sends you the plan and price, makes it, checks it frame by frame and adds voice and captions. In Claude Code, the `short-form-producer` agent does the same in the background while you carry on.
+
 Steps 1-3 work on their own, with anything you film yourself. Step 4 onwards makes the clips for you.
 
 ## Quick start
@@ -73,6 +75,8 @@ Copy one of these into your agent:
 
 > Rate this hook: "I tried every sourdough starter so you don't have to."
 
+> Make me a narrated Short, about 20 seconds, on why cats knock things off tables. Voice and captions, ready to upload.
+
 > Plan a week of TikToks for my corner bakery and make them.
 
 > Here's a Reel I love: *(paste the link or a screenshot)*. Make one like it about my dog-walking business.
@@ -93,6 +97,7 @@ Your agent tells you what something costs **before** it makes anything, and wait
 
 | Skill | What you get |
 |---|---|
+| [`short-form-studio`](skills/short-form-studio/SKILL.md) | From "I want more buyers" or "explain this" to one finished file: the right workflow, one price to agree to, every picture and clip checked, voice and captions put on with free tools on your computer. |
 | [`study-a-reel`](skills/study-a-reel/SKILL.md) | Why a post works: the hook, beats, pacing and look, and whether it really beat that account's usual views. Free. |
 | [`hook-check`](skills/hook-check/SKILL.md) | Your first 3 seconds scored out of 100, what loses viewers, and three honest rewrites. Free. |
 | [`beat-sheet`](skills/beat-sheet/SKILL.md) | A timed plan for a 15, 30 or 60-second video: job, line, on-screen text, visual. Free. |
@@ -149,6 +154,11 @@ Live prices for every model: [openbroll.com/price-index](https://openbroll.com/p
 <details><summary><b>Do I need an API key?</b></summary>
 
 No. You sign in once when your agent first connects (OAuth). If you prefer keys, you can make one on openbroll.com.
+</details>
+
+<details><summary><b>What runs on my computer?</b></summary>
+
+Only `short-form-studio` runs anything: one small Python file that uses [ffmpeg](https://ffmpeg.org) and [Pillow](https://python-pillow.org) to join clips, add captions and draw frame sheets. The first run may download Pillow; your files never leave your computer. Without ffmpeg you still get the joined video, the voice and its caption file for your own editor.
 </details>
 
 <details><summary><b>Does it post for me?</b></summary>
