@@ -6,7 +6,7 @@ description: Generate short AI videos through OpenBroll: Grok Imagine, Veo 3.1, 
 
 1. Call `list_models` for the video models and their prices. The summary says the length and whether the clip has sound; quote both.
 2. From text: `generate_video` with a prompt describing the subject, the motion and the setting. Use `aspect_ratio: "9:16"` for TikTok, Reels and Shorts unless they ask otherwise. Unless they name a model, start with the cheapest one with sound (Grok Imagine, about $0.29 for 6 seconds). Add a `camera` move if they want one (no price change).
-3. From a picture: make or pick a finished picture first (`generate_image` or `list_library`), then `animate_image` with the motion to add. The clip keeps the picture's shape and lighting.
+3. From a picture: make or pick a finished picture first (`generate_image` or `list_saved`), then `animate_image` with the motion to add. The clip keeps the picture's shape and lighting.
 4. Always quote the price and get a yes before starting; pass `confirm_credits`.
 5. Clips take one to three minutes: use `get_generation` (it waits up to 20 seconds per call) and tell the person it is still working.
 

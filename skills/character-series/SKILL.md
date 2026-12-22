@@ -54,7 +54,7 @@ Clips can look fine at a glance and break for a second. Before the person sees t
 - Group episodes in the platform's series or playlist feature where it has one.
 - After a week, save each episode's views with `record_post_results` (or read `get_post_stats`) and lean the next episodes into what was shared most.
 
-Tools: `generate_image`, `create_character`, `list_characters`, `render_scene`, `animate_image`, `create_story`, `render_story`, `get_story`, `record_post_results`, `get_post_stats`, `get_balance`.
+Tools: `generate_image`, `create_character`, `list_saved`, `render_scene`, `animate_image`, `create_story`, `render_story`, `get_story`, `record_post_results`, `get_post_stats`, `get_balance`.
 
 ## Rules for every render
 - **Connect first.** These skills use the OpenBroll MCP server at `https://openbroll.com/mcp/skills`. In Claude Code the plugin adds it: run `/mcp` and sign in. In other clients, add a connector with that URL. A new account starts with free credits; no API key is needed.

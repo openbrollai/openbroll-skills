@@ -9,14 +9,14 @@ You do the thinking (niche, hooks, captions, days); OpenBroll makes the videos a
 If your client shows MCP prompts, the server's **content_system** prompt walks the same steps.
 
 1. Ask three things only: what the channel or business is about, which platforms (TikTok, Reels, Shorts), and how many posts this week (3 to 7; 5 is a good start). Ask for a budget if they did not give one.
-2. Call `get_format_stats` (what got views, theirs first, then everyone's) and `list_formats` (ready formats such as product reveal, POV, before/after, doorbell cam, tiny story, countdown).
+2. Call `list_formats` with `results: true` (what got views, theirs first, then everyone's) and `list_formats` alone (ready formats such as product reveal, POV, before/after, doorbell cam, tiny story, countdown).
 3. Write the week. For each post: a day, a platform, a format, the subject, a hook for the first two seconds, a caption and 3 to 5 hashtags. Mix formats; lead with the ones that got views. Call `create_content_plan` (free).
 4. Call `get_content_plan`: it prices the next step for the whole week. Tell the person the total and what their balance covers.
 5. After a yes, run `render_content_plan` step by step: `pictures`, then `clips` once the pictures finish, then `video` (joining is free). Check `get_content_plan` between steps.
 6. Hand back each post as: day, platform, video link, hook, caption, hashtags. Suggest they download the videos now.
 7. Next week, ask how the posts did and save it with `record_post_results` (or read `get_post_stats` if they connected an account). The next plan leans on what worked.
 
-Tools: `get_format_stats`, `list_formats`, `create_content_plan`, `get_content_plan`, `render_content_plan`, `record_post_results`, `get_post_stats`, `get_balance`.
+Tools: `list_formats`, `create_content_plan`, `get_content_plan`, `render_content_plan`, `record_post_results`, `get_post_stats`, `get_balance`.
 
 ## What makes people stop and share
 - **Open on the surprise.** The first frame is the most surprising moment, not the setup. Something changes in the first second.
