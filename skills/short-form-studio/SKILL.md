@@ -16,6 +16,7 @@ Say it back in one line: who watches, what they should do after, by when, and th
 | To explain or tell something, with a voice | C. Narrated Short | `script-writer` |
 | Reach from a quick funny or odd clip | D. Found footage or tiny story | `faceless-shorts` |
 | "One like this" (a post, a trend) | E. Their version of a post | `copy-a-post` |
+| Shots over a video they filmed of someone talking | | `b-roll` |
 | Shorts out of a podcast, talk or stream | F. Cut a long video | |
 | A steady week | G. Week plan | `weekly-content` |
 | A presenter on camera, or another language | H. Talking and dubbing | |

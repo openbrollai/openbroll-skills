@@ -33,6 +33,7 @@ Skills for TikTok, Reels and Shorts, for Claude, Claude Code, ChatGPT, Codex and
 | 2. Score your opening and get three stronger ones | [`hook-check`](skills/hook-check/SKILL.md) | Nothing. Free |
 | 3. Lay it out beat by beat: job, line, on-screen text, visual, seconds | [`beat-sheet`](skills/beat-sheet/SKILL.md) | Nothing. Free |
 | 4. Nothing to film? Make the visuals | [`faceless-shorts`](skills/faceless-shorts/SKILL.md), [`copy-a-post`](skills/copy-a-post/SKILL.md) | The OpenBroll connector |
+| 4a. Already film yourself? Put B-roll over it | [`b-roll`](skills/b-roll/SKILL.md) | The OpenBroll connector for new shots |
 | 4b. Run a series with the same character every episode, the kind people follow | [`character-series`](skills/character-series/SKILL.md) | The OpenBroll connector |
 | 5. Plan and make a whole week, learning from last week's views | [`weekly-content`](skills/weekly-content/SKILL.md) | The OpenBroll connector |
 
@@ -77,6 +78,8 @@ Copy one of these into your agent:
 
 > Make me a narrated Short, about 20 seconds, on why cats knock things off tables. Voice and captions, ready to upload.
 
+> Here's my talking video and its captions. Add B-roll where I mention something worth seeing, $2 max.
+
 > Plan a week of TikToks for my corner bakery and make them.
 
 > Here's a Reel I love: *(paste the link or a screenshot)*. Make one like it about my dog-walking business.
@@ -103,6 +106,7 @@ Your agent tells you what something costs **before** it makes anything, and wait
 | [`beat-sheet`](skills/beat-sheet/SKILL.md) | A timed plan for a 15, 30 or 60-second video: job, line, on-screen text, visual. Free. |
 | [`weekly-content`](skills/weekly-content/SKILL.md) | A week of posts planned around your niche: hooks, captions, hashtags and the videos themselves. Next week learns from your views. |
 | [`copy-a-post`](skills/copy-a-post/SKILL.md) | Your own version of a post you like: the same kind of shot, pace and style, about your subject. Never their footage, words or faces. |
+| [`b-roll`](skills/b-roll/SKILL.md) | Shots over a video you already filmed, on the words they show. Your sound stays untouched. One finished file, or trimmed shots named by time for CapCut, Premiere or Resolve. |
 | [`faceless-shorts`](skills/faceless-shorts/SKILL.md) | Formats that work with nobody on camera: doorbell and CCTV clips, tiny stories, countdowns, explainers, quotes. |
 | [`character-series`](skills/character-series/SKILL.md) | A series people follow: one made-up character who looks the same every episode, a season arc, numbered episodes, cliffhangers and comment votes. |
 | [`script-writer`](skills/script-writer/SKILL.md) | A 15, 30 or 60-second script with a hook for the first two seconds, then a voiceover or a video from it. |
@@ -158,7 +162,7 @@ No. You sign in once when your agent first connects (OAuth). If you prefer keys,
 
 <details><summary><b>What runs on my computer?</b></summary>
 
-Only `short-form-studio` runs anything: one small Python file that uses [ffmpeg](https://ffmpeg.org) and [Pillow](https://python-pillow.org) to join clips, add captions and draw frame sheets. The first run may download Pillow; your files never leave your computer. Without ffmpeg you still get the joined video, the voice and its caption file for your own editor.
+Two skills run something, one small Python file each. `b-roll` uses [ffmpeg](https://ffmpeg.org) to put shots over your video, and offers a free local transcriber if you have no captions. `short-form-studio` uses [ffmpeg](https://ffmpeg.org) and [Pillow](https://python-pillow.org) to join clips, add captions and draw frame sheets. The first run may download Pillow; your files never leave your computer. Without ffmpeg you still get the joined video, the voice and its caption file for your own editor.
 </details>
 
 <details><summary><b>Does it post for me?</b></summary>
