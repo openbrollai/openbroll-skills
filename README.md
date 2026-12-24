@@ -80,6 +80,8 @@ Copy one of these into your agent:
 
 > Here's my talking video and its captions. Add B-roll where I mention something worth seeing, $2 max.
 
+> Here's a voice memo of me telling the story. Make the video around it.
+
 > Plan a week of TikToks for my corner bakery and make them.
 
 > Here's a Reel I love: *(paste the link or a screenshot)*. Make one like it about my dog-walking business.

@@ -27,6 +27,7 @@ A clip made from a picture keeps that picture's shape, so make the picture 9:16.
 ## C. Narrated Short: explain or tell
 1. Script (free): your own, or `write_script`. About 2.5 spoken words a second, so 20 seconds is about 50 words. Open on the surprising fact, not the question about it. Check the facts, and rewrite a draft that only repeats the idea.
 2. `make_voiceover`, whole script in one call. `get_generation` returns **two files: the MP3 and a .vtt with captions timed from the voice.** Download both, and check that the captions say what the script says. If the voice runs more than a few seconds off the plan, change the number of shots within the agreed total, or ask.
+   **Their own recording instead** (a voice memo, a podcast cut)? Skip the script and `make_voiceover`: it goes in as `voice`, any format ffmpeg reads. Use its .srt or .vtt as `vtt`; with none, the free local transcriber in the `b-roll` skill makes one. Never change or re-voice their words without being asked.
 3. Read the .vtt times. Give each sentence its own shot, as long as that sentence. A sentence longer than the clip model's length gets two shots.
 4. The same person, animal or object in several shots? Make it once and save it, as in B steps 2-3, and put that picture in the plan's price. Then `create_story` with one paragraph per shot (free), then `pictures`, look, `clips`, check.
 5. `short.py finish` with `voice`, `vtt`, a `hook`, and each clip's `end` set to its sentence's length. No tool of OpenBroll's joins a voice to clips: this step does it.

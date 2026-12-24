@@ -11,7 +11,7 @@ Their video stays as it is: same words, same sound, same length. You choose the 
 2. **The words with times.** Use a caption file they have (.srt or .vtt from CapCut, Premiere, YouTube, Descript or Riverside). None? Offer free, local transcription and say that it downloads a speech model the first time: `uvx --from openai-whisper whisper talk.mp4 --model base --output_format srt`. With no shell, ask them to paste the transcript with times. Never guess a time. Captions time whole lines; for the word itself use word times (`--word_timestamps True` with Whisper), or work it out from its place in the line and check the frame.
 3. **Where it goes next:** a finished file, shots for their editor, or both. If they edit in CapCut, Premiere, Resolve or Final Cut, give them the shots.
 
-Ask for whatever is missing in one message.
+Ask for whatever is missing in one message. Only a voice recording, with no picture at all? That is `short-form-studio`, workflow C.
 
 ## 2. Pick the moments (free)
 Read the whole transcript first. A line earns a shot when the viewer would want to **see** it:
@@ -58,7 +58,7 @@ python3 scripts/broll.py check plan.json
 python3 scripts/broll.py cut plan.json finished.mp4     # one file, their sound untouched
 python3 scripts/broll.py parts plan.json shots/         # or: trimmed shots named by the time they go in
 ```
-Open the sheet that `cut` draws. Every row must go face, shot, shot, shot, face (or straight into the next shot). Set `"ai": false` in the plan on footage they shot. Then look at each new shot closely: hands, faces, labels and anything that changes halfway.
+A long video takes a while (20 minutes at 720p took about 3 on a laptop): run it in the background and say so, or hand over the parts. Open the sheet that `cut` draws. Every row must go face, shot, shot, shot, face (or straight into the next shot). Set `"ai": false` in the plan on footage they shot. Then look at each new shot closely: hands, faces, labels and anything that changes halfway.
 
 No shell (Claude app, ChatGPT)? Give them the links and the table with the start time and length of each shot.
 
