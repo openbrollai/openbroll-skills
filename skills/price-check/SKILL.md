@@ -1,6 +1,6 @@
 ---
 name: price-check
-description: Check what an AI image or video would cost on OpenBroll before signing up: the dollar price per render for every model, at list price and on each plan. Works without an account. Use when someone asks how much an AI image or video costs, which model is cheapest on OpenBroll, or to compare plans.
+description: "Check what an AI image or video would cost on OpenBroll before signing up: the dollar price per render for every model, at list price and on each plan. Works without an account. Use when someone asks how much an AI image or video costs, which model is cheapest on OpenBroll, or to compare plans."
 ---
 # Price check (no account needed)
 

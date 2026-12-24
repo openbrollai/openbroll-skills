@@ -1,6 +1,6 @@
 ---
 name: script-writer
-description: Write a script for a short vertical video (15, 30 or 60 seconds) with OpenBroll: a hook for the first two seconds, a few beats and the words read aloud, then turn it into a voiceover or a video. Use when someone wants a TikTok, Reel or Shorts script, a hook, a voiceover script, or help turning an idea into a short video.
+description: "Write a script for a short vertical video (15, 30 or 60 seconds) with OpenBroll: a hook for the first two seconds, a few beats and the words read aloud, then turn it into a voiceover or a video. Use when someone wants a TikTok, Reel or Shorts script, a hook, a voiceover script, or help turning an idea into a short video."
 ---
 # Script writer
 

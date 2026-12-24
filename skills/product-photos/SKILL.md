@@ -1,6 +1,6 @@
 ---
 name: product-photos
-description: Make e-commerce product photos from one product photo with OpenBroll: a clean white packshot, a lifestyle scene, nine angles in a grid, and golden-hour relighting, each priced before it runs. Use when someone wants product shots, packshots, listing photos, Amazon or Shopify images, or ad pictures of a product they sell.
+description: "Make e-commerce product photos from one product photo with OpenBroll: a clean white packshot, a lifestyle scene, nine angles in a grid, and golden-hour relighting, each priced before it runs. Use when someone wants product shots, packshots, listing photos, Amazon or Shopify images, or ad pictures of a product they sell."
 ---
 # Product photos from one photo
 

@@ -1,6 +1,6 @@
 ---
 name: copy-a-post
-description: Make your own version of a TikTok, Reel or Short you like with OpenBroll: from a link, a screenshot or a description, it matches the kind of shot, pace and style and makes a new video about your subject, priced before anything renders. Use when someone says "make one like this", shares a viral post they want to copy, or asks for a video in the style of a trend.
+description: "Make your own version of a TikTok, Reel or Short you like with OpenBroll: from a link, a screenshot or a description, it matches the kind of shot, pace and style and makes a new video about your subject, priced before anything renders. Use when someone says \"make one like this\", shares a viral post they want to copy, or asks for a video in the style of a trend."
 ---
 # Make one like this
 

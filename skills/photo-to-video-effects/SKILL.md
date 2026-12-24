@@ -1,6 +1,6 @@
 ---
 name: photo-to-video-effects
-description: Turn one photo into a trending short clip or picture with OpenBroll templates: snow globe, happy dance, zoom out to space, confetti, holiday card, action figure, anime portrait, pro headshot, royal pet portrait. Use when someone wants an AI effect, a viral photo trend, a photo-to-video effect or a fun edit of their own photo or pet.
+description: "Turn one photo into a trending short clip or picture with OpenBroll templates: snow globe, happy dance, zoom out to space, confetti, holiday card, action figure, anime portrait, pro headshot, royal pet portrait. Use when someone wants an AI effect, a viral photo trend, a photo-to-video effect or a fun edit of their own photo or pet."
 ---
 # Photo to video effects and templates
 

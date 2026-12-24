@@ -1,6 +1,6 @@
 ---
 name: ai-video-generation
-description: Generate short AI videos through OpenBroll: Grok Imagine, Veo 3.1, Kling, MiniMax, Muse Video and more from one balance, text-to-video or a picture brought to life, vertical for TikTok, Reels and Shorts by default, with the dollar price shown before every clip. Use when someone asks for an AI video, a clip, a b-roll shot, image-to-video or animating a picture.
+description: "Generate short AI videos through OpenBroll: Grok Imagine, Veo 3.1, Kling, MiniMax, Muse Video and more from one balance, text-to-video or a picture brought to life, vertical for TikTok, Reels and Shorts by default, with the dollar price shown before every clip. Use when someone asks for an AI video, a clip, a b-roll shot, image-to-video or animating a picture."
 ---
 # AI video generation
 

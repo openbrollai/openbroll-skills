@@ -1,6 +1,6 @@
 ---
 name: faceless-shorts
-description: Make faceless YouTube Shorts, TikToks and Reels with OpenBroll from ready formats that need nobody on camera: doorbell and CCTV clips, dashcam and trail-cam moments, tiny five-scene stories, countdowns, myth vs fact, explainers, quotes and satisfying loops. Use when someone wants a faceless channel, viral-style clips without showing their face, or a quick format to fill a posting schedule.
+description: "Make faceless YouTube Shorts, TikToks and Reels with OpenBroll from ready formats that need nobody on camera: doorbell and CCTV clips, dashcam and trail-cam moments, tiny five-scene stories, countdowns, myth vs fact, explainers, quotes and satisfying loops. Use when someone wants a faceless channel, viral-style clips without showing their face, or a quick format to fill a posting schedule."
 ---
 # Faceless Shorts
 

@@ -1,6 +1,6 @@
 ---
 name: weekly-content
-description: Plan and make a week of short vertical videos for TikTok, Instagram Reels and YouTube Shorts from one sentence about a niche or business: hooks, captions, hashtags and the rendered MP4s, priced for the whole week first, with next week learning from views. Use when someone wants a content calendar, daily or weekly posts, a faceless channel, "what should I post", or a steady stream of Shorts for a brand.
+description: "Plan and make a week of short vertical videos for TikTok, Instagram Reels and YouTube Shorts from one sentence about a niche or business: hooks, captions, hashtags and the rendered MP4s, priced for the whole week first, with next week learning from views. Use when someone wants a content calendar, daily or weekly posts, a faceless channel, \"what should I post\", or a steady stream of Shorts for a brand."
 ---
 # A week of posts
 

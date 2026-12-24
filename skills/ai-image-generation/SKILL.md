@@ -1,6 +1,6 @@
 ---
 name: ai-image-generation
-description: Generate images with AI through OpenBroll: Seedream 5.5, GPT Image 2, Ideogram V3 and Qwen-Image (words spelled right), Nano Banana Pro and FLUX.2 from one balance, the dollar price shown before every image. Use when someone asks Claude to generate, create or draw an image, picture, poster, thumbnail or illustration.
+description: "Generate images with AI through OpenBroll: Seedream 5.5, GPT Image 2, Ideogram V3 and Qwen-Image (words spelled right), Nano Banana Pro and FLUX.2 from one balance, the dollar price shown before every image. Use when someone asks Claude to generate, create or draw an image, picture, poster, thumbnail or illustration."
 ---
 # AI image generation
 
