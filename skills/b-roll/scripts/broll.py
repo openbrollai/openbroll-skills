@@ -85,7 +85,7 @@ def load(path):
         if not still and (start < 0 or start + length > p["seconds"] + 0.05):
             stop(f"{s['file']} is {p['seconds']:.1f}s long; {length:.1f}s from {start}s does not fit")
         if (p["w"] > p["h"]) != (main["w"] > main["h"]) and p["w"] != p["h"]:
-            print(f"LOOK: {s['file']} is {p['w']}x{p['h']} over a {main['w']}x{main['h']} video; its sides are cut off")
+            print(f"LOOK: {s['file']} is {p['w']}x{p['h']} over a {main['w']}x{main['h']} video; its {'sides are' if p['w'] > p['h'] else 'top and bottom are'} cut off")
         shots.append({"file": f, "at": at, "for": length, "from": start, "still": still, "ai": s.get("ai", True) is not False})
         end = at + length
     covered = sum(s["for"] for s in shots)
